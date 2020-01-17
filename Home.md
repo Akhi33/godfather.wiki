@@ -1,3 +1,3 @@
 Welcome to the godfather wiki!
 
-sl no|name|usn
+slno|name|usn
